@@ -382,20 +382,20 @@
           },
           "position": "LD",
           "regular": {
-            "assists": 32,
-            "gamesPlayed": 92,
-            "giveaways": 21,
+            "assists": 38,
+            "gamesPlayed": 96,
+            "giveaways": 23,
             "goals": 10,
-            "hits": 161,
+            "hits": 172,
             "pim": 48,
-            "plusMinus": -30,
-            "points": 42,
-            "ppPoints": 8,
+            "plusMinus": -24,
+            "points": 48,
+            "ppPoints": 9,
             "shPoints": 0,
-            "shotsBlocked": 145,
-            "shotsOnGoal": 136,
-            "takeaways": 46,
-            "timeOnIce": 113318
+            "shotsBlocked": 150,
+            "shotsOnGoal": 138,
+            "takeaways": 47,
+            "timeOnIce": 118183
           },
           "stints": [
             {
@@ -416,20 +416,20 @@
                 "timeOnIce": 7007
               },
               "regular": {
-                "assists": 32,
-                "gamesPlayed": 92,
-                "giveaways": 21,
+                "assists": 38,
+                "gamesPlayed": 96,
+                "giveaways": 23,
                 "goals": 10,
-                "hits": 161,
+                "hits": 172,
                 "pim": 48,
-                "plusMinus": -30,
-                "points": 42,
-                "ppPoints": 8,
+                "plusMinus": -24,
+                "points": 48,
+                "ppPoints": 9,
                 "shPoints": 0,
-                "shotsBlocked": 145,
-                "shotsOnGoal": 136,
-                "takeaways": 46,
-                "timeOnIce": 113318
+                "shotsBlocked": 150,
+                "shotsOnGoal": 138,
+                "takeaways": 47,
+                "timeOnIce": 118183
               },
               "seasons": [
                 90,
