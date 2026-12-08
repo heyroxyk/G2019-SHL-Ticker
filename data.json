@@ -382,20 +382,20 @@
           },
           "position": "LD",
           "regular": {
-            "assists": 39,
-            "gamesPlayed": 99,
-            "giveaways": 25,
-            "goals": 10,
-            "hits": 175,
-            "pim": 48,
-            "plusMinus": -24,
-            "points": 49,
-            "ppPoints": 10,
+            "assists": 43,
+            "gamesPlayed": 103,
+            "giveaways": 26,
+            "goals": 11,
+            "hits": 177,
+            "pim": 50,
+            "plusMinus": -15,
+            "points": 54,
+            "ppPoints": 11,
             "shPoints": 0,
-            "shotsBlocked": 152,
-            "shotsOnGoal": 142,
-            "takeaways": 49,
-            "timeOnIce": 122093
+            "shotsBlocked": 154,
+            "shotsOnGoal": 154,
+            "takeaways": 51,
+            "timeOnIce": 127154
           },
           "stints": [
             {
@@ -416,20 +416,20 @@
                 "timeOnIce": 7007
               },
               "regular": {
-                "assists": 39,
-                "gamesPlayed": 99,
-                "giveaways": 25,
-                "goals": 10,
-                "hits": 175,
-                "pim": 48,
-                "plusMinus": -24,
-                "points": 49,
-                "ppPoints": 10,
+                "assists": 43,
+                "gamesPlayed": 103,
+                "giveaways": 26,
+                "goals": 11,
+                "hits": 177,
+                "pim": 50,
+                "plusMinus": -15,
+                "points": 54,
+                "ppPoints": 11,
                 "shPoints": 0,
-                "shotsBlocked": 152,
-                "shotsOnGoal": 142,
-                "takeaways": 49,
-                "timeOnIce": 122093
+                "shotsBlocked": 154,
+                "shotsOnGoal": 154,
+                "takeaways": 51,
+                "timeOnIce": 127154
               },
               "seasons": [
                 90,
@@ -574,9 +574,10 @@
           "seasons": [
             88,
             89,
-            90
+            90,
+            91
           ],
-          "selections": 3
+          "selections": 4
         },
         "WJC": {
           "indexID": 3145,
