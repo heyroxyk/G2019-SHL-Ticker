@@ -365,20 +365,20 @@
           "indexID": 6211,
           "lastSeason": 91,
           "playoffs": {
-            "assists": 9,
-            "gamesPlayed": 9,
+            "assists": 11,
+            "gamesPlayed": 12,
             "giveaways": 4,
-            "goals": 1,
-            "hits": 16,
+            "goals": 3,
+            "hits": 27,
             "pim": 4,
-            "plusMinus": -5,
-            "points": 10,
-            "ppPoints": 4,
+            "plusMinus": 2,
+            "points": 14,
+            "ppPoints": 5,
             "shPoints": 0,
-            "shotsBlocked": 17,
-            "shotsOnGoal": 14,
-            "takeaways": 7,
-            "timeOnIce": 12415
+            "shotsBlocked": 20,
+            "shotsOnGoal": 21,
+            "takeaways": 11,
+            "timeOnIce": 16718
           },
           "position": "LD",
           "regular": {
@@ -400,20 +400,20 @@
           "stints": [
             {
               "playoffs": {
-                "assists": 9,
-                "gamesPlayed": 9,
+                "assists": 11,
+                "gamesPlayed": 12,
                 "giveaways": 4,
-                "goals": 1,
-                "hits": 16,
+                "goals": 3,
+                "hits": 27,
                 "pim": 4,
-                "plusMinus": -5,
-                "points": 10,
-                "ppPoints": 4,
+                "plusMinus": 2,
+                "points": 14,
+                "ppPoints": 5,
                 "shPoints": 0,
-                "shotsBlocked": 17,
-                "shotsOnGoal": 14,
-                "takeaways": 7,
-                "timeOnIce": 12415
+                "shotsBlocked": 20,
+                "shotsOnGoal": 21,
+                "takeaways": 11,
+                "timeOnIce": 16718
               },
               "regular": {
                 "assists": 64,
